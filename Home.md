@@ -3,6 +3,7 @@ bfconvert.sh - shell script will be called from binary, in order to generate pre
 browsefile.json - contains all settings.
 
 **### In order to use preview generationffmpeg/vipsthumbnail should be installed!**
+
 **### In order to download multiple selected files/folders zip tool should be installed in your system!**
 
 
