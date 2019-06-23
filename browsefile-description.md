@@ -60,7 +60,7 @@ ip -> address of the interface to attach web interface for
 
 log -> path for the log file
 
-configRamRefreshSeconds -> when settings changed, it will be stored only after this interval of time.
+configRamRefreshSeconds -> when settings changed from the UI, it will be stored only after this interval of time.
 
 auth : method -> available :  proxy(authenticate by proxy header), ip(authenticate by user ip adress), noauth (admin user only), default (Login+password)
 
