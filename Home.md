@@ -2,20 +2,20 @@ Next files should be located in same folder: bf binary, browsefile.json, bfconve
 bfconvert.sh - shell script will be called from binary, in order to generate previews for video and images
 browsefile.json - contains all settings.
 
-**In order to use preview generationffmpeg/vipsthumbnail should be installed!**
-**In order to download multiple selected files/folders zip tool should be installed in your system!**
+In order to use preview generationffmpeg/vipsthumbnail should be installed!
+In order to download multiple selected files/folders zip tool should be installed in your system!
 
 browsefile.json
-### users -> array of users
-### users:firstRun ->true/false  if true, will generate password hash only for the first run
-### users:admin -> true/false if true, user is admin
-### users:allowEdit-> true/false possibility to edit text files
-### users:allowNew -> true/false possibility to create new files
-### users:lockPassword -> true/false if true,Prevents the user to change its password.
-### users:locale -> locale of the interface
-### users:password ->type your new password, and put firstRun as true, this will hash it
-### users:homePath -> path in filesystem to store files
-### users:previewPath ->path to store image/video previews. Note, this path cant be inside "path" directory! for example: 
+users -> array of users
+users:firstRun ->true/false  if true, will generate password hash only for the first run
+users:admin -> true/false if true, user is admin
+users:allowEdit->true/false possibility to edit text files
+users:allowNew ->true/false possibility to create new files
+users:lockPassword ->true/false if true,Prevents the user to change its password.
+users:locale -> locale of the interface
+users:password ->type your new password, and put firstRun as true, this will hash it
+users:homePath -> path in filesystem to store files
+users:previewPath ->path to store image/video previews. Note, this path cant be inside "path" directory! for example: 
 -"homePath": "/tmp/user1",
 -"previewPath": "/tmp/user1/preview", <---error! Cant be inside homePath!
 -"previewPath": "/tmp/user1-preview", ---> works
