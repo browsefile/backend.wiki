@@ -2,8 +2,9 @@ Next files should be located in same folder :  bf, browsefile.json, bfconvert.sh
 bfconvert.sh - shell script will be called from binary, in order to generate previews for video and images
 browsefile.json - contains all settings.
 
-In order to use preview generationffmpeg/vipsthumbnail should be installed!
-In order to download multiple selected files/folders zip tool should be installed in your system!
+**In order to use preview generationffmpeg/vipsthumbnail should be installed!**
+
+**In order to download multiple selected files/folders zip tool should be installed in your system!**
 
 
 users -> array of users
