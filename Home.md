@@ -9,7 +9,7 @@ browsefile.json - contains all settings.
 
 users -> array of users
 
-users : firstRun ->true/false  if true, will generate password hash only for the first run
+users : hashPasswordFirstRun ->true/false  if true, will generate password hash only for the first run
 
 users : admin -> true/false if true, user is admin
 
@@ -22,15 +22,6 @@ users : lockPassword ->true/false if true,Prevents the user to change its passwo
 users : locale -> locale of the interface
 
 users : password ->type your new password, and put firstRun as true, this will hash it
-
-users : homePath -> path in filesystem to store files
-
-users : previewPath ->path to store image/video previews. Note, this path cant be inside "path" directory! for example :  
--"homePath" :  "/tmp/user1",
--"previewPath" :  "/tmp/user1/preview", <---error! Cant be inside homePath!
--"previewPath" :  "/tmp/user1-preview", ---> works
-
-
 
 users : username -> Name of the user to login
 
@@ -72,13 +63,13 @@ preview : allowGeneratePreview -> true/false enable/disable preview, note additi
 
 preview : threads -> if your cpu has multiple cores/threads you can put more then 1, this will improve preview generation for multiple files.
 
-preview : firstRun -> true/false will pre-generate all previews, for all users
+preview : previewOnFirstRun -> true/false will pre-generate all previews, for all users
 
 tlsKey -> path to the tls key in order to enable https, can be empty   
 
 tlsCert -> path to the tls certificate file in order to enable https, can be empty.
 you can generate self signed certificates by next commands  : 
-
+filesPath -> working directory for all user files  and previews
 
 openssl genrsa -out server.key 2048
 openssl ecparam -genkey -name secp384r1 -out server.key
