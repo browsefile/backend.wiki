@@ -51,7 +51,7 @@ ip -> address of the interface to attach web interface for
 
 log -> path for the log file
 
-externalShareHost : URL for external shares
+externalShareHost : URL for external shares, example : http://mydomain.com:8080
 
 auth : method -> available :  proxy(authenticate by proxy header), ip(authenticate by user ip adress), noauth (admin user only), default (Login+password)
 
