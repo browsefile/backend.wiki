@@ -1,6 +1,7 @@
-Next files should be located in same folder :  bf, browsefile.json, bfconvert.sh.
-bfconvert.sh - shell script will be called from binary, in order to generate previews for video and images
-browsefile.json - contains all settings.
+How to run it ? 
+-Download release version that fits your cpu.
+-Unpack, modify browsefile.json
+-type ./bf in terminal
 
 **In order to use preview generationffmpeg/vipsthumbnail should be installed!**
 
