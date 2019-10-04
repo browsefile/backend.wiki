@@ -1,7 +1,12 @@
 How to run it ? 
+
 -Download release version that fits your cpu.
+
 -Unpack, modify browsefile.json
+
 -type ./bf in terminal
+
+
 
 **In order to use preview generationffmpeg/vipsthumbnail should be installed!**
 
